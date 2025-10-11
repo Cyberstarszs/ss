@@ -1,5 +1,5 @@
 const router = require('express').Router();
-
+router.use('/book', require('./book'));
 router.use('/student', require('./student'));
 
 router.get('/', (req, res) => {
